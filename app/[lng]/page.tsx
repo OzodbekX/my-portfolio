@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import MainPage from "@/views/MainPage";
+import MainPage from "@/views/MainPageAnimated";
 import { isLocale, locales } from "@/i18n/getMessages";
 
 type PageProps = {
