@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "title": "Ozodbek Xayrullayev | Portfolio",
+    "description": "Elegant portfolio for Ozodbek Xayrullayev, focused on web products, cloud platforms, and product-driven frontend engineering."
+  },
+  "brand": {
+    "name": "Ozodbek Xayrullayev",
+    "role": "Frontend Developer"
+  },
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "strengths": "Strengths",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Portfolio",
+    "title": "Building clear digital products with elegant interfaces and practical engineering.",
+    "description": "Frontend-focused developer with hands-on work across telecom products, cloud platforms, business tools, and machine learning demos. I care about structure, visual polish, and useful product outcomes.",
+    "primaryAction": "View Projects",
+    "secondaryAction": "Get In Touch"
+  },
+  "stats": [
+    {
+      "value": "8+",
+      "label": "public product links in the resume"
+    },
+    {
+      "value": "3",
+      "label": "working languages"
+    },
+    {
+      "value": "1",
+      "label": "product mindset across design and code"
+    }
+  ],
+  "about": {
+    "title": "About",
+    "lead": "I build user-facing web experiences that need to feel trustworthy, readable, and fast.",
+    "description": "The resume points to work in telecom, cloud, service marketplaces, enterprise systems, and ML experiments. That mix suggests a developer comfortable with both product presentation and implementation detail."
+  },
+  "strengths": {
+    "title": "Core Strengths",
+    "items": [
+      "Clean frontend implementation with attention to UI detail",
+      "Product pages and dashboards for real-world business flows",
+      "Cross-domain work: telecom, cloud, services, and ML demos",
+      "Ability to present technical work clearly to users and teams"
+    ]
+  },
+  "projects": {
+    "title": "Selected Work",
+    "description": "Projects and links surfaced from the resume PDF.",
+    "items": [
+      {
+        "name": "Turon Telecom",
+        "summary": "A telecom-facing web presence built around clarity, service communication, and customer trust.",
+        "href": "https://turontelecom.uz/ru",
+        "type": "Live site"
+      },
+      {
+        "name": "TCloud",
+        "summary": "A cloud platform website with enterprise positioning and a technical product narrative.",
+        "href": "https://tcloud.uz/en",
+        "type": "Live site"
+      },
+      {
+        "name": "Uygawifi",
+        "summary": "Consumer internet product experience focused on accessibility and straightforward conversion.",
+        "href": "https://uygawifi.uz/",
+        "type": "Live site"
+      },
+      {
+        "name": "Usta365",
+        "summary": "Service marketplace style product with practical flows for connecting users and providers.",
+        "href": "https://usta365.uz/",
+        "type": "Live site"
+      },
+      {
+        "name": "Coffee House",
+        "summary": "A frontend showcase project demonstrating interface styling and presentation work.",
+        "href": "https://github.com/OzodbekX/Coffee-House/blob/gh-pages/README.md",
+        "type": "GitHub project"
+      },
+      {
+        "name": "Germes",
+        "summary": "Enterprise-style system entry point, indicating experience around internal or business-oriented tools.",
+        "href": "https://germes.uz/login/login.aspx?ReturnUrl=%2Fdefault.aspx",
+        "type": "Business platform"
+      },
+      {
+        "name": "Uzbek Foods Classifier",
+        "summary": "Machine learning demo published on Hugging Face, showing experimentation beyond standard web UI work.",
+        "href": "https://huggingface.co/spaces/ozodnx/supervised_learning_uzbek_foods",
+        "type": "ML demo"
+      },
+      {
+        "name": "EffNetB2 Uzbek Foods",
+        "summary": "A second ML prototype focused on image classification workflow and model presentation.",
+        "href": "https://huggingface.co/spaces/ozodnx/effnetb2__uzb_foods",
+        "type": "ML demo"
+      }
+    ]
+  },
+  "recognition": {
+    "title": "Learning and Growth",
+    "description": "The resume also references professional certification and public profile links.",
+    "items": [
+      "EPAM certificate included in the resume",
+      "Active GitHub profile for public code and demos",
+      "LinkedIn profile for professional background and networking"
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Available for product frontend work, polished landing pages, and web applications with a strong visual layer.",
+    "emailLabel": "Email",
+    "linkedinLabel": "LinkedIn",
+    "githubLabel": "GitHub"
+  }
+}

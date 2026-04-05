@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "title": "Ozodbek Xayrullayev | Portfolio",
+    "description": "Ozodbek Xayrullayev uchun elegant portfolio. Telekom, cloud platformalar va product frontend ishlari jamlangan."
+  },
+  "brand": {
+    "name": "Ozodbek Xayrullayev",
+    "role": "Frontend Developer"
+  },
+  "nav": {
+    "about": "Haqida",
+    "projects": "Loyihalar",
+    "strengths": "Kuchli tomonlar",
+    "contact": "Aloqa"
+  },
+  "hero": {
+    "eyebrow": "Portfolio",
+    "title": "Elegant interfeys va amaliy engineering bilan aniq raqamli mahsulotlar quraman.",
+    "description": "Frontend yo'nalishidagi dasturchi. Telekom mahsulotlari, cloud platformalar, biznes servislar va machine learning demo loyihalari ustida ishlaganman. Men uchun struktura, vizual sifat va foydali natija muhim.",
+    "primaryAction": "Loyihalarni ko'rish",
+    "secondaryAction": "Bog'lanish"
+  },
+  "stats": [
+    {
+      "value": "8+",
+      "label": "rezyumedagi ommaviy product havolalari"
+    },
+    {
+      "value": "3",
+      "label": "ishchi til"
+    },
+    {
+      "value": "1",
+      "label": "dizayn va kodni birlashtiruvchi product yondashuv"
+    }
+  ],
+  "about": {
+    "title": "Men haqimda",
+    "lead": "Men ishonchli, o'qilishi oson va tez ishlaydigan foydalanuvchi interfeyslarini quraman.",
+    "description": "Rezyumedagi havolalar telekom, cloud, servis marketplace, enterprise tizimlar va ML tajribalarini ko'rsatadi. Bu esa product taqdimoti bilan implementatsiya detallarini birga olib bora olishimni bildiradi."
+  },
+  "strengths": {
+    "title": "Asosiy kuchli tomonlar",
+    "items": [
+      "UI detallariga e'tibor bilan toza frontend implementatsiya",
+      "Real biznes jarayonlari uchun product sahifalar va dashboardlar",
+      "Turli sohalarda ishlash: telecom, cloud, servislar va ML demo",
+      "Texnik ishlarni foydalanuvchi va jamoa uchun aniq ko'rsatib berish"
+    ]
+  },
+  "projects": {
+    "title": "Tanlangan ishlar",
+    "description": "Resume PDF ichidan ko'ringan loyihalar va havolalar.",
+    "items": [
+      {
+        "name": "Turon Telecom",
+        "summary": "Telekom yo'nalishidagi sayt. Xizmatlarni aniq tushuntirish va ishonch hissini berishga yo'naltirilgan.",
+        "href": "https://turontelecom.uz/ru",
+        "type": "Live site"
+      },
+      {
+        "name": "TCloud",
+        "summary": "Texnik product narrative va enterprise positioning bilan cloud platforma sayti.",
+        "href": "https://tcloud.uz/en",
+        "type": "Live site"
+      },
+      {
+        "name": "Uygawifi",
+        "summary": "Internet xizmati uchun sodda va tushunarli foydalanuvchi tajribasi.",
+        "href": "https://uygawifi.uz/",
+        "type": "Live site"
+      },
+      {
+        "name": "Usta365",
+        "summary": "Foydalanuvchi va xizmat ko'rsatuvchini bog'laydigan marketplace uslubidagi mahsulot.",
+        "href": "https://usta365.uz/",
+        "type": "Live site"
+      },
+      {
+        "name": "Coffee House",
+        "summary": "Interfeys styling va vizual taqdimotni ko'rsatadigan frontend showcase loyiha.",
+        "href": "https://github.com/OzodbekX/Coffee-House/blob/gh-pages/README.md",
+        "type": "GitHub project"
+      },
+      {
+        "name": "Germes",
+        "summary": "Ichki yoki biznes jarayonlariga yo'naltirilgan enterprise platforma kirish nuqtasi.",
+        "href": "https://germes.uz/login/login.aspx?ReturnUrl=%2Fdefault.aspx",
+        "type": "Business platform"
+      },
+      {
+        "name": "Uzbek Foods Classifier",
+        "summary": "Hugging Face'da joylangan machine learning demo. Oddiy web UI'dan tashqari tajribalarni ko'rsatadi.",
+        "href": "https://huggingface.co/spaces/ozodnx/supervised_learning_uzbek_foods",
+        "type": "ML demo"
+      },
+      {
+        "name": "EffNetB2 Uzbek Foods",
+        "summary": "Tasvir klassifikatsiyasi va model taqdimotiga qaratilgan ikkinchi ML prototype.",
+        "href": "https://huggingface.co/spaces/ozodnx/effnetb2__uzb_foods",
+        "type": "ML demo"
+      }
+    ]
+  },
+  "recognition": {
+    "title": "Rivojlanish va o'sish",
+    "description": "Resume ichida sertifikat va professional profil havolalari ham bor.",
+    "items": [
+      "Resume ichida EPAM sertifikati ko'rsatilgan",
+      "Public kod va demo ishlar uchun faol GitHub profili",
+      "Professional background va networking uchun LinkedIn profili"
+    ]
+  },
+  "contact": {
+    "title": "Aloqa",
+    "description": "Product frontend, elegant landing page va kuchli vizual qatlamga ega web ilovalar uchun murojaat qilishingiz mumkin.",
+    "emailLabel": "Email",
+    "linkedinLabel": "LinkedIn",
+    "githubLabel": "GitHub"
+  }
+}
