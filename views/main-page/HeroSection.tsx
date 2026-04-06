@@ -1,12 +1,11 @@
 import RevealCard from "@/components/RevealCard";
 import Image from "next/image";
 import type { PortfolioCopy } from "@/views/main-page/types";
+import { useTranslations } from "next-intl";
 
-type HeroSectionProps = {
-  copy: PortfolioCopy;
-};
 
-export default function HeroSection({ copy }: HeroSectionProps) {
+export default function HeroSection() {
+  const t = useTranslations();
   return (
     <section className="grid gap-6 lg:grid-cols-[2.2fr_0.85fr]">
       <RevealCard direction="left">
@@ -14,26 +13,26 @@ export default function HeroSection({ copy }: HeroSectionProps) {
           <div className="absolute -top-24 right-[-5rem] h-52 w-52 rounded-full bg-cyan-400/18 blur-3xl" />
           <div className="absolute bottom-[-4rem] left-[-2rem] h-40 w-40 rounded-full bg-amber-300/12 blur-3xl" />
           <p className="mb-5 text-sm tracking-[0.4em] text-cyan-200 uppercase">
-            {copy.hero.eyebrow}
+            {t("hero.eyebrow")}
           </p>
           <h2 className="max-w-2xl text-4xl leading-tight font-semibold text-balance text-white sm:text-5xl lg:text-6xl">
-            {copy.hero.title}
+            {t("hero.title")}
           </h2>
           <p className="mt-6 max-w-xl text-base leading-8 text-white/2 sm:text-lg">
-            {copy.hero.description}
+            {t("hero.description")}
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
               href="#projects"
               className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-100"
             >
-              {copy.hero.primaryAction}
+              {t("hero.primaryAction")}
             </a>
             <a
               href="#contact"
               className="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
             >
-              {copy.hero.secondaryAction}
+              {t("hero.secondaryAction")}
             </a>
           </div>
         </div>
@@ -44,7 +43,7 @@ export default function HeroSection({ copy }: HeroSectionProps) {
           <div className="relative mx-auto w-full max-w-[280px] overflow-hidden rounded-[2rem]  p-3 backdrop-blur-xl sm:max-w-[320px]">
             <Image
               src="/my-image.png"
-              alt={copy.brand.name}
+              alt={t("hero.imageAlt")}
               width={900}
               height={1100}
               priority

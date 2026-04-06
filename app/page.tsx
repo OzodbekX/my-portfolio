@@ -1,5 +1,12 @@
-import { redirect } from "next/navigation";
+import MainPage from "@/views/main-page";
 
-export default function Home() {
-  redirect("/en");
+type PageProps = {
+  params: Promise<{ lng: string }>;
+};
+
+
+
+export default async function Home({ params }: PageProps) {
+
+  return <MainPage lng={'en'} />;
 }

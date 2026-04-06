@@ -5,7 +5,7 @@
   },
   "brand": {
     "name": "Ozodbek Xayrullayev",
-    "role": "Frontend Developer"
+    "role": "Softwere Engineer"
   },
   "nav": {
     "about": "Haqida",
@@ -117,5 +117,12 @@
     "emailLabel": "Email",
     "linkedinLabel": "LinkedIn",
     "githubLabel": "GitHub"
+  },
+  "seo": {
+    "main": {
+      "title": "Ozodbek Xayrullayev | Software Engineer Portfoliо",
+      "description": "Frontend yo‘nalishida ixtisoslashgan dasturiy injener. React, Next.js va .NET yordamida zamonaviy veb-ilovalar, cloud platformalar va foydalanuvchi interfeyslarini ishlab chiqaman.",
+      "keywords": "dasturchi, frontend developer, react, next.js, .net, veb dasturlash, portfolio, javascript, typescript, cloud ilovalar"
+    }
   }
 }

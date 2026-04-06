@@ -5,7 +5,7 @@
   },
   "brand": {
     "name": "Ozodbek Xayrullayev",
-    "role": "Frontend Developer"
+    "role": "Software Engineer"
   },
   "nav": {
     "about": "About",
@@ -117,5 +117,12 @@
     "emailLabel": "Email",
     "linkedinLabel": "LinkedIn",
     "githubLabel": "GitHub"
+  },
+  "seo": {
+    "main": {
+      "title": "Ozodbek Xayrullayev | Software Engineer Portfolio",
+      "description": "Software engineer specializing in frontend development, building scalable web applications, cloud-based platforms, and modern user interfaces using React, Next.js, and .NET.",
+      "keywords": "software engineer, frontend developer, react, next.js, .net, web development, portfolio, javascript, typescript, cloud applications"
+    }
   }
 }
