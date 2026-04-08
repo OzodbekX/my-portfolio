@@ -25,7 +25,6 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
   -ms-overflow-style: none;
-  scrollbar-width: none;
 }
 
 html::-webkit-scrollbar,
@@ -54,7 +53,7 @@ body::-webkit-scrollbar {
   width: 100%;
   max-width: 80rem;
   flex-direction: column;
-  padding: 1.5rem 1.25rem;
+  padding: 1rem 1rem;
 }
 
 @media (min-width: 640px) {
