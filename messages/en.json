@@ -18,7 +18,8 @@
     "title": "Full-stack developer with 5 years of experience in backend and frontend solutions. Skilled in API design, SQL migrations, and end-to-end testing. Proficient in Python, .NET, React, and Next.js, with a focus on software quality and effective collaboration in remote environments.",
     "description": "Frontend-focused developer with hands-on work across telecom products, cloud platforms, business tools, and machine learning demos. I care about structure, visual polish, and useful product outcomes.",
     "primaryAction": "View Projects",
-    "secondaryAction": "Get In Touch"
+    "secondaryAction": "Get In Touch",
+    "resumeAction": "Download CV"
   },
   "stats": [
     {

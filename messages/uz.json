@@ -18,7 +18,8 @@
     "title": "Backend va frontend yechimlarida 5 yillik tajribaga ega full-stack dasturchiman. API dizayni, SQL migratsiyalari va end-to-end testlar bo'yicha tajribaga egaman. Python, .NET, React va Next.js texnologiyalarini yaxshi bilaman, dasturiy ta'minot sifati va masofaviy jamoalarda samarali hamkorlikka alohida e'tibor qarataman.",
     "description": "Frontend yo'nalishidagi dasturchi. Telekom mahsulotlari, cloud platformalar, biznes servislar va machine learning demo loyihalari ustida ishlaganman. Men uchun struktura, vizual sifat va foydali natija muhim.",
     "primaryAction": "Loyihalarni ko'rish",
-    "secondaryAction": "Bog'lanish"
+    "secondaryAction": "Bog'lanish",
+    "resumeAction": "CV yuklab olish"
   },
   "stats": [
     {

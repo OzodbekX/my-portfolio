@@ -13,7 +13,7 @@ export default function ContactSection() {
           {t("nav.contact")}
         </p>
         <div className="mt-3 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <div className="max-w-2xl">
+          <div className="max-w-xl">
             <h3 className="text-3xl font-semibold text-white">{t("contact.title")}</h3>
             <p className="mt-4 text-base leading-8 text-white/72">
               {t("contact.description")}
@@ -54,7 +54,7 @@ export default function ContactSection() {
                 <span className="block text-xs tracking-[0.28em] text-white/40 uppercase">
                   {t("contact.githubLabel")}
                 </span>
-                <span className="mt-2 block font-medium">github.com/OzodbekX</span>
+                <span className="mt-2 block font-medium">OzodbekX</span>
               </a>
             </RevealCard>
           </div>
