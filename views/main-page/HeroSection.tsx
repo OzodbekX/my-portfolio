@@ -16,12 +16,12 @@ export default function HeroSection() {
           <p className="mb-5 text-sm tracking-[0.4em] text-cyan-200 uppercase">
             {t("hero.eyebrow")}
           </p>
-          <h2 className="max-w-2xl text-4xl leading-tight font-semibold text-balance text-white sm:text-5xl lg:text-6xl">
+          <h2 className="max-w-2xl text-3xl leading-tight font-semibold text-balance text-white ">
             {t("hero.title")}
           </h2>
-          <p className="mt-6 max-w-xl text-base leading-8 text-white/2 sm:text-lg">
+          {/* <p className="mt-6 max-w-xl text-base leading-8 text-white/2 sm:text-lg">
             {t("hero.description")}
-          </p>
+          </p> */}
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
               href="#projects"
@@ -41,12 +41,12 @@ export default function HeroSection() {
 
       <div className="grid gap-4">
         <RevealCard direction="right">
-          <div className="relative mx-auto w-full max-w-[280px] overflow-hidden rounded-[2rem]  p-3 backdrop-blur-xl sm:max-w-[320px]">
+          <div className="relative mx-auto w-full max-w-[280px] overflow-hidden rounded-[2rem]  p-2 backdrop-blur-xl sm:max-w-[320px]">
             <Image
               src="/my-image.png"
               alt={t("brand.name")}
-              width={900}
-              height={1100}
+              width={800}
+              height={800}
               priority
               className="h-auto w-full rounded-[1.4rem] object-contain"
             />
@@ -59,9 +59,9 @@ export default function HeroSection() {
             delayMs={index * 70}
             className="mx-auto w-full max-w-[280px] sm:max-w-[320px]"
           >
-            <div className="rounded-[1.75rem] border border-white/10 bg-white/6 p-6 backdrop-blur-xl">
+            <div className="rounded-[1.75rem] border border-white/10 bg-white/6 p-4 backdrop-blur-xl">
               <div className="text-3xl font-semibold text-white">{item.value}</div>
-              <p className="mt-2 max-w-xs text-sm leading-6 text-white/65">
+              <p className="max-w-xs text-sm leading-6 text-white/65">
                 {item.label}
               </p>
             </div>

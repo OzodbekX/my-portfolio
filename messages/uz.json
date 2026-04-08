@@ -15,7 +15,7 @@
   },
   "hero": {
     "eyebrow": "Portfolio",
-    "title": "Elegant interfeys va amaliy engineering bilan aniq raqamli mahsulotlar quraman.",
+    "title": "Backend va frontend yechimlarida 5 yillik tajribaga ega full-stack dasturchiman. API dizayni, SQL migratsiyalari va end-to-end testlar bo'yicha tajribaga egaman. Python, .NET, React va Next.js texnologiyalarini yaxshi bilaman, dasturiy ta'minot sifati va masofaviy jamoalarda samarali hamkorlikka alohida e'tibor qarataman.",
     "description": "Frontend yo'nalishidagi dasturchi. Telekom mahsulotlari, cloud platformalar, biznes servislar va machine learning demo loyihalari ustida ishlaganman. Men uchun struktura, vizual sifat va foydali natija muhim.",
     "primaryAction": "Loyihalarni ko'rish",
     "secondaryAction": "Bog'lanish"
@@ -75,6 +75,18 @@
         "summary": "Foydalanuvchi va xizmat ko'rsatuvchini bog'laydigan marketplace uslubidagi mahsulot.",
         "href": "https://usta365.uz/",
         "type": "Live site"
+      },
+      {
+        "name": "Chron.uz",
+        "summary": "Next.js va Django yordamida yaratilgan zamonaviy veb-platforma. Kuchli frontend va ishonchli backend yechimini birlashtiradi.",
+        "href": "https://chron.uz/",
+        "type": "Live site"
+      },
+      {
+        "name": "@myturonbot",
+        "summary": "Turon Telecom uchun yaratilgan Telegram bot. Internet provayder mijozlariga xizmatlar va qo'llab-quvvatlash bilan tezroq ishlash imkonini beradi.",
+        "href": "https://t.me/myturonbot",
+        "type": "Telegram bot"
       },
       {
         "name": "Coffee House",

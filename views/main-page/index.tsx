@@ -14,7 +14,7 @@ export default function MainPage({ lng }: MainPageProps) {
   return (
     <>
       <HeroSection />
-      <AboutSection />
+      {/* <AboutSection /> */}
       <ProjectsSection />
       <StrengthsSection />
       <ContactSection />
