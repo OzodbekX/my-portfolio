@@ -4,19 +4,17 @@ import HeroSection from "@/views/main-page/HeroSection";
 import ProjectsSection from "@/views/main-page/ProjectsSection";
 import SiteFooter from "@/views/main-page/SiteFooter";
 import StrengthsSection from "@/views/main-page/StrengthsSection";
-import type { PortfolioCopy } from "@/views/main-page/types";
 import { Locale } from "next-intl";
 
 type MainPageProps = {
   lng: Locale;
 };
 
-export default function MainPageAnimated({ lng }: MainPageProps) {
-
+export default function MainPage({ lng }: MainPageProps) {
   return (
     <>
-      <HeroSection/>
-      <AboutSection/>
+      <HeroSection />
+      <AboutSection />
       <ProjectsSection />
       <StrengthsSection />
       <ContactSection />

@@ -1,11 +1,12 @@
 import RevealCard from "@/components/RevealCard";
 import Image from "next/image";
-import type { PortfolioCopy } from "@/views/main-page/types";
 import { useTranslations } from "next-intl";
-
+import type { PortfolioCopy } from "@/views/main-page/types";
 
 export default function HeroSection() {
   const t = useTranslations();
+  const stats = t.raw("stats") as PortfolioCopy["stats"];
+
   return (
     <section className="grid gap-6 lg:grid-cols-[2.2fr_0.85fr]">
       <RevealCard direction="left">
@@ -43,7 +44,7 @@ export default function HeroSection() {
           <div className="relative mx-auto w-full max-w-[280px] overflow-hidden rounded-[2rem]  p-3 backdrop-blur-xl sm:max-w-[320px]">
             <Image
               src="/my-image.png"
-              alt={t("hero.imageAlt")}
+              alt={t("brand.name")}
               width={900}
               height={1100}
               priority
@@ -51,7 +52,7 @@ export default function HeroSection() {
             />
           </div>
         </RevealCard>
-        {copy.stats.map((item, index) => (
+        {stats.map((item, index) => (
           <RevealCard
             key={item.label}
             direction={index % 2 === 0 ? "left" : "right"}

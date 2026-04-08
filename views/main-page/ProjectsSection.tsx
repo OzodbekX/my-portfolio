@@ -1,11 +1,11 @@
 import RevealCard from "@/components/RevealCard";
+import { useTranslations } from "next-intl";
 import type { PortfolioCopy } from "@/views/main-page/types";
 
-type ProjectsSectionProps = {
-  copy: PortfolioCopy;
-};
+export default function ProjectsSection() {
+  const t = useTranslations();
+  const items = t.raw("projects.items") as PortfolioCopy["projects"]["items"];
 
-export default function ProjectsSection({ copy }: ProjectsSectionProps) {
   return (
     <section id="projects" className="mt-6">
       <RevealCard
@@ -15,18 +15,18 @@ export default function ProjectsSection({ copy }: ProjectsSectionProps) {
         <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="text-sm tracking-[0.35em] text-white/40 uppercase">
-              {copy.nav.projects}
+              {t("nav.projects")}
             </p>
             <h3 className="mt-3 text-3xl font-semibold text-white">
-              {copy.projects.title}
+              {t("projects.title")}
             </h3>
           </div>
           <p className="max-w-xl text-sm leading-7 text-white/65">
-            {copy.projects.description}
+            {t("projects.description")}
           </p>
         </div>
         <div className="grid gap-4 lg:grid-cols-2">
-          {copy.projects.items.map((project, index) => (
+          {items.map((project, index) => (
             <RevealCard
               key={project.name}
               direction={index % 2 === 0 ? "left" : "right"}

@@ -1,11 +1,8 @@
 import RevealCard from "@/components/RevealCard";
-import type { PortfolioCopy } from "@/views/main-page/types";
+import { useTranslations } from "next-intl";
 
-type ContactSectionProps = {
-  copy: PortfolioCopy;
-};
-
-export default function ContactSection({ copy }: ContactSectionProps) {
+export default function ContactSection() {
+  const t = useTranslations();
   return (
     <section id="contact" className="mt-6">
       <RevealCard
@@ -13,13 +10,13 @@ export default function ContactSection({ copy }: ContactSectionProps) {
         className="rounded-[2rem] border border-white/10 bg-[linear-gradient(135deg,rgba(34,211,238,0.12),rgba(15,23,42,0.45),rgba(250,204,21,0.08))] p-8 backdrop-blur-xl"
       >
         <p className="text-sm tracking-[0.35em] text-white/45 uppercase">
-          {copy.nav.contact}
+          {t("nav.contact")}
         </p>
         <div className="mt-3 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <h3 className="text-3xl font-semibold text-white">{copy.contact.title}</h3>
+            <h3 className="text-3xl font-semibold text-white">{t("contact.title")}</h3>
             <p className="mt-4 text-base leading-8 text-white/72">
-              {copy.contact.description}
+              {t("contact.description")}
             </p>
           </div>
           <div className="grid gap-3 sm:grid-cols-3">
@@ -29,7 +26,7 @@ export default function ContactSection({ copy }: ContactSectionProps) {
                 className="block rounded-2xl border border-white/12 bg-slate-950/35 px-5 py-4 text-sm text-white/78 transition hover:bg-slate-950/60"
               >
                 <span className="block text-xs tracking-[0.28em] text-white/40 uppercase">
-                  {copy.contact.emailLabel}
+                  {t("contact.emailLabel")}
                 </span>
                 <span className="mt-2 block font-medium">ozodnx@gmail.com</span>
               </a>
@@ -42,7 +39,7 @@ export default function ContactSection({ copy }: ContactSectionProps) {
                 className="block rounded-2xl border border-white/12 bg-slate-950/35 px-5 py-4 text-sm text-white/78 transition hover:bg-slate-950/60"
               >
                 <span className="block text-xs tracking-[0.28em] text-white/40 uppercase">
-                  {copy.contact.linkedinLabel}
+                  {t("contact.linkedinLabel")}
                 </span>
                 <span className="mt-2 block font-medium">LinkedIn Profile</span>
               </a>
@@ -55,7 +52,7 @@ export default function ContactSection({ copy }: ContactSectionProps) {
                 className="block rounded-2xl border border-white/12 bg-slate-950/35 px-5 py-4 text-sm text-white/78 transition hover:bg-slate-950/60"
               >
                 <span className="block text-xs tracking-[0.28em] text-white/40 uppercase">
-                  {copy.contact.githubLabel}
+                  {t("contact.githubLabel")}
                 </span>
                 <span className="mt-2 block font-medium">github.com/OzodbekX</span>
               </a>
