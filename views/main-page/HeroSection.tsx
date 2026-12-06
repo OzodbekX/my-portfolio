@@ -9,7 +9,7 @@ export default function HeroSection() {
 
   return (
     <section className="grid gap-6 lg:grid-cols-[2.2fr_0.85fr]">
-      <RevealCard direction="left">
+      <div className="hero-in">
         <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/7 p-8 shadow-2xl shadow-black/20 backdrop-blur-2xl sm:p-10">
           <div className="absolute -top-24 right-[-5rem] h-52 w-52 rounded-full bg-cyan-400/18 blur-3xl" />
           <div className="absolute bottom-[-4rem] left-[-2rem] h-40 w-40 rounded-full bg-amber-300/12 blur-3xl" />
@@ -19,9 +19,6 @@ export default function HeroSection() {
           <h2 className="max-w-2xl text-3xl leading-tight font-semibold text-balance text-white ">
             {t("hero.title")}
           </h2>
-          {/* <p className="mt-6 max-w-xl text-base leading-8 text-white/2 sm:text-lg">
-            {t("hero.description")}
-          </p> */}
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
               href="#projects"
@@ -49,21 +46,23 @@ export default function HeroSection() {
             </a>
           </div>
         </div>
-      </RevealCard>
+      </div>
 
       <div className="grid gap-4">
-        <RevealCard direction="right">
+        <div className="hero-in">
           <div className="relative mx-auto w-full max-w-[280px] overflow-hidden rounded-[2rem]  p-2 backdrop-blur-xl sm:max-w-[320px]">
             <Image
               src="/my-image.png"
               alt={t("brand.name")}
               width={800}
               height={800}
-              priority
+              preload
+              fetchPriority="high"
+              sizes="(min-width: 640px) 320px, 280px"
               className="h-auto w-full rounded-[1.4rem] object-contain"
             />
           </div>
-        </RevealCard>
+        </div>
         {stats.map((item, index) => (
           <RevealCard
             key={item.label}

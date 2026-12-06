@@ -8,8 +8,6 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -65,5 +63,17 @@ body::-webkit-scrollbar {
 @media (min-width: 1024px) {
   .locale-shell__inner {
     padding-inline: 2.5rem;
+  }
+}
+
+/* Above-the-fold entrance animation: pure CSS so it never waits for hydration (protects LCP). */
+@keyframes hero-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-in {
+    animation: hero-in 600ms ease-out both;
   }
 }

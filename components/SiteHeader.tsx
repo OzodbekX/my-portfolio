@@ -1,10 +1,8 @@
-'use client';
-
 import LanguageSwitcher from "@/components/LanguageSwitcher";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
-export default function SiteHeader() {
-  const t = useTranslations();
+export default async function SiteHeader() {
+  const t = await getTranslations();
 
   return (
     <header className="sticky top-4 z-20 mb-8 rounded-[1.75rem] border border-white/10 bg-white/5 px-5 py-3 backdrop-blur-xl sm:rounded-full sm:px-4">

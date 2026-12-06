@@ -9,6 +9,28 @@ type RevealCardProps = {
   delayMs?: number;
 };
 
+// One observer shared by every card instead of one per card.
+const callbacks = new WeakMap<Element, () => void>();
+let sharedObserver: IntersectionObserver | null = null;
+
+function getObserver() {
+  if (!sharedObserver) {
+    sharedObserver = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            callbacks.get(entry.target)?.();
+            callbacks.delete(entry.target);
+            sharedObserver?.unobserve(entry.target);
+          }
+        }
+      },
+      { threshold: 0.15 }
+    );
+  }
+  return sharedObserver;
+}
+
 export default function RevealCard({
   children,
   className = "",
@@ -20,38 +42,32 @@ export default function RevealCard({
 
   useEffect(() => {
     const node = ref.current;
-
     if (!node) {
       return;
     }
 
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setVisible(true);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.15 }
-    );
-
+    const observer = getObserver();
+    callbacks.set(node, () => setVisible(true));
     observer.observe(node);
 
-    return () => observer.disconnect();
+    return () => {
+      callbacks.delete(node);
+      observer.unobserve(node);
+    };
   }, []);
 
   const hiddenClass =
     direction === "right"
-      ? "translate-x-16 opacity-0"
-      : "-translate-x-16 opacity-0";
+      ? "motion-safe:translate-x-16 opacity-0"
+      : "motion-safe:-translate-x-16 opacity-0";
 
   return (
     <div
       ref={ref}
-      className={`transition-all duration-700 ease-out will-change-transform ${
+      className={`transition-[opacity,translate] duration-700 ease-out motion-reduce:duration-0 ${
         visible ? "translate-x-0 opacity-100" : hiddenClass
       } ${className}`}
-      style={{ transitionDelay: `${delayMs}ms` }}
+      style={delayMs ? { transitionDelay: `${delayMs}ms` } : undefined}
     >
       {children}
     </div>
